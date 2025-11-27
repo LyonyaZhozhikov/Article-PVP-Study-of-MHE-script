@@ -1,0 +1,36 @@
+{
+ "chain_iptm": [
+  0.35,
+  0.35
+ ],
+ "chain_pair_iptm": [
+  [
+   0.79,
+   0.35
+  ],
+  [
+   0.35,
+   0.68
+  ]
+ ],
+ "chain_pair_pae_min": [
+  [
+   0.76,
+   11.41
+  ],
+  [
+   12.84,
+   0.76
+  ]
+ ],
+ "chain_ptm": [
+  0.79,
+  0.68
+ ],
+ "fraction_disordered": 0.11,
+ "has_clash": 0.0,
+ "iptm": 0.35,
+ "num_recycles": 10.0,
+ "ptm": 0.59,
+ "ranking_score": 0.45
+}
